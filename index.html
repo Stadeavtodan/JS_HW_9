@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    button {
+      padding: 10px 15px;
+      margin: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <button onclick="coffee.enable()">Увімкнути</button>
+  <button onclick="coffee.disable()">Вимкнути</button>
+  <button onclick="coffee.setWaterAmount(prompt('Liters: '))">Залити воду</button>
+  <button onclick="getBoilTime()">отримати час готування</button>
+  <button onclick="coffee.run()">Запустити</button>
+  <button onclick="coffee.stop()">Зупинити</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
